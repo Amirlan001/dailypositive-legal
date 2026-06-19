@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DailyPositive – Legal</title>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: #0a0a0a;
+      color: #e0e0e0;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 32px 16px;
+    }
+
+    .logo { font-size: 48px; margin-bottom: 12px; }
+
+    h1 {
+      font-size: 28px;
+      font-weight: 800;
+      color: #fff;
+      margin-bottom: 6px;
+    }
+    .subtitle {
+      font-size: 14px;
+      color: rgba(255,255,255,0.4);
+      margin-bottom: 40px;
+    }
+
+    .cards {
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+      width: 100%;
+      max-width: 420px;
+    }
+
+    a.card {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      background: rgba(255,255,255,0.05);
+      border: 1px solid rgba(255,255,255,0.1);
+      border-radius: 18px;
+      padding: 20px 22px;
+      text-decoration: none;
+      transition: background 0.2s, border-color 0.2s;
+    }
+    a.card:hover {
+      background: rgba(255,255,255,0.09);
+      border-color: rgba(255,255,255,0.18);
+    }
+
+    .card-icon {
+      width: 46px;
+      height: 46px;
+      border-radius: 12px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 22px;
+      flex-shrink: 0;
+    }
+    .card-icon.blue  { background: rgba(99,179,237,0.15); }
+    .card-icon.purple { background: rgba(154,114,255,0.15); }
+
+    .card-text h2 {
+      font-size: 16px;
+      font-weight: 700;
+      color: #fff;
+      margin-bottom: 3px;
+    }
+    .card-text p {
+      font-size: 13px;
+      color: rgba(255,255,255,0.45);
+    }
+
+    .arrow {
+      margin-left: auto;
+      font-size: 18px;
+      color: rgba(255,255,255,0.2);
+    }
+
+    footer {
+      margin-top: 48px;
+      font-size: 12px;
+      color: rgba(255,255,255,0.25);
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="logo">🌱</div>
+  <h1>DailyPositive</h1>
+  <p class="subtitle">Legal Documents</p>
+
+  <div class="cards">
+    <a class="card" href="privacy-policy.html">
+      <div class="card-icon blue">🔒</div>
+      <div class="card-text">
+        <h2>Privacy Policy</h2>
+        <p>How we collect, store and protect your data</p>
+      </div>
+      <span class="arrow">›</span>
+    </a>
+
+    <a class="card" href="terms-of-use.html">
+      <div class="card-icon purple">📄</div>
+      <div class="card-text">
+        <h2>Terms of Use</h2>
+        <p>Subscription terms, user responsibilities and policies</p>
+      </div>
+      <span class="arrow">›</span>
+    </a>
+  </div>
+
+  <footer>
+    © 2026 DailyPositive · Amirlan Timuruly<br />
+    <a href="mailto:amirlantimuruly363@gmail.com" style="color:rgba(255,255,255,0.35)">
+      amirlantimuruly363@gmail.com
+    </a>
+  </footer>
+
+</body>
+</html>

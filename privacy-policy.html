@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy – DailyPositive</title>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: #0a0a0a;
+      color: #e0e0e0;
+      line-height: 1.7;
+      padding: 0 16px 60px;
+    }
+
+    header {
+      background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);
+      padding: 48px 24px 36px;
+      text-align: center;
+      border-bottom: 1px solid rgba(255,255,255,0.06);
+    }
+    header .badge {
+      display: inline-block;
+      background: rgba(99,179,237,0.15);
+      border: 1px solid rgba(99,179,237,0.3);
+      color: #63b3ed;
+      font-size: 12px;
+      font-weight: 600;
+      letter-spacing: 1.2px;
+      text-transform: uppercase;
+      padding: 4px 14px;
+      border-radius: 20px;
+      margin-bottom: 16px;
+    }
+    header h1 {
+      font-size: clamp(26px, 5vw, 38px);
+      font-weight: 700;
+      color: #fff;
+      margin-bottom: 8px;
+    }
+    header p {
+      font-size: 14px;
+      color: rgba(255,255,255,0.45);
+    }
+
+    .container {
+      max-width: 780px;
+      margin: 0 auto;
+      padding-top: 40px;
+    }
+
+    section {
+      background: rgba(255,255,255,0.04);
+      border: 1px solid rgba(255,255,255,0.08);
+      border-radius: 18px;
+      padding: 28px 28px;
+      margin-bottom: 20px;
+    }
+
+    h2 {
+      font-size: 18px;
+      font-weight: 700;
+      color: #fff;
+      margin-bottom: 14px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    h2 .icon {
+      width: 30px;
+      height: 30px;
+      border-radius: 8px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 15px;
+      flex-shrink: 0;
+      background: rgba(99,179,237,0.12);
+    }
+
+    p { font-size: 15px; color: rgba(255,255,255,0.72); margin-bottom: 10px; }
+    p:last-child { margin-bottom: 0; }
+
+    ul { padding-left: 20px; }
+    li { font-size: 15px; color: rgba(255,255,255,0.72); margin-bottom: 6px; }
+
+    .highlight {
+      background: rgba(99,179,237,0.08);
+      border-left: 3px solid #63b3ed;
+      padding: 12px 16px;
+      border-radius: 0 10px 10px 0;
+      margin-top: 12px;
+    }
+    .highlight p { color: rgba(255,255,255,0.85); margin: 0; }
+
+    a { color: #63b3ed; text-decoration: none; }
+    a:hover { text-decoration: underline; }
+
+    footer {
+      text-align: center;
+      padding-top: 40px;
+      font-size: 13px;
+      color: rgba(255,255,255,0.3);
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="badge">Legal</div>
+  <h1>Privacy Policy</h1>
+  <p>DailyPositive &nbsp;·&nbsp; Last updated: June 7, 2026</p>
+</header>
+
+<div class="container">
+
+  <section>
+    <h2><span class="icon">👋</span> Introduction</h2>
+    <p>
+      DailyPositive ("we", "our", or "us") is developed by <strong style="color:#fff">Amirlan Timuruly</strong>.
+      This Privacy Policy explains how we collect, use, and protect information when you use our iOS application.
+    </p>
+    <p>By using DailyPositive, you agree to the practices described in this policy.</p>
+  </section>
+
+  <section>
+    <h2><span class="icon">📋</span> Information We Collect</h2>
+    <p>We collect the following types of information to provide and improve the app:</p>
+    <ul>
+      <li><strong style="color:#fff">Account information:</strong> your name and email address (provided during sign-up or via Sign in with Apple)</li>
+      <li><strong style="color:#fff">Goals:</strong> titles, categories, statuses, and dates of your daily goals</li>
+      <li><strong style="color:#fff">Focus sessions:</strong> duration, success flag, and timestamp of each session</li>
+      <li><strong style="color:#fff">Projects &amp; tasks:</strong> names and completion statuses of projects and their tasks</li>
+      <li><strong style="color:#fff">Profile data:</strong> display name and chosen avatar emoji</li>
+    </ul>
+    <div class="highlight">
+      <p>We do <strong>not</strong> collect location data, contacts, camera access, or any other sensitive device information.</p>
+    </div>
+  </section>
+
+  <section>
+    <h2><span class="icon">🍎</span> Sign in with Apple</h2>
+    <p>
+      If you choose to sign in using Apple ID, Apple may share your name and email address with us
+      <em>only if you consent</em>. Apple also offers the option to hide your real email using a
+      relay address — we support this fully.
+    </p>
+    <p>We never receive your Apple ID password or any other Apple account credentials.</p>
+  </section>
+
+  <section>
+    <h2><span class="icon">☁️</span> How We Store Your Data</h2>
+    <p>
+      Your data is stored securely in the cloud using <strong style="color:#fff">Supabase</strong>,
+      hosted in the <strong style="color:#fff">Japan (ap-northeast-1)</strong> region.
+      Supabase is SOC 2 compliant and encrypts data at rest and in transit using TLS.
+    </p>
+    <p>
+      Row-Level Security (RLS) policies ensure that each user can only access their own data —
+      your goals and sessions are never visible to other users.
+    </p>
+  </section>
+
+  <section>
+    <h2><span class="icon">🎯</span> How We Use Your Information</h2>
+    <ul>
+      <li>To sync your goals, focus sessions, and projects across sessions and devices</li>
+      <li>To display your progress statistics and streak information</li>
+      <li>To generate AI productivity insights (with your consent, Premium feature)</li>
+      <li>To authenticate you securely</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2><span class="icon">🔒</span> Data Sharing</h2>
+    <p>
+      We do <strong style="color:#fff">not sell, rent, or share</strong> your personal data with
+      third parties for advertising or marketing purposes.
+    </p>
+    <p>
+      The only third-party service that processes your data is Supabase (infrastructure / database)
+      and, if you use AI Analysis, the Anthropic API — which receives anonymized productivity
+      statistics (counts and percentages, never goal titles or personal identifiers).
+    </p>
+  </section>
+
+  <section>
+    <h2><span class="icon">🗑️</span> Account Deletion</h2>
+    <p>
+      You can delete your account and all associated data at any time from the
+      <strong style="color:#fff">Profile → Delete Account</strong> option within the app.
+      Upon deletion, all your goals, focus sessions, projects, and profile information are
+      permanently removed from our servers within 30 days.
+    </p>
+  </section>
+
+  <section>
+    <h2><span class="icon">🍪</span> Cookies</h2>
+    <p>
+      DailyPositive is a native iOS application and does <strong style="color:#fff">not</strong>
+      use cookies or any browser-based tracking technologies.
+    </p>
+  </section>
+
+  <section>
+    <h2><span class="icon">👶</span> Children's Privacy</h2>
+    <p>
+      DailyPositive is not directed at children under the age of 13. We do not knowingly collect
+      personal information from children under 13. If you believe a child has provided us with
+      personal data, please contact us and we will delete it promptly.
+    </p>
+  </section>
+
+  <section>
+    <h2><span class="icon">🔄</span> Changes to This Policy</h2>
+    <p>
+      We may update this Privacy Policy from time to time. We will notify you of significant
+      changes by updating the "Last updated" date at the top of this page. Continued use of
+      the app after changes constitutes acceptance of the updated policy.
+    </p>
+  </section>
+
+  <section>
+    <h2><span class="icon">✉️</span> Contact Us</h2>
+    <p>If you have any questions or requests regarding this Privacy Policy, please contact:</p>
+    <p>
+      <strong style="color:#fff">Amirlan Timuruly</strong><br />
+      <a href="mailto:amirlantimuruly363@gmail.com">amirlantimuruly363@gmail.com</a>
+    </p>
+  </section>
+
+</div>
+
+<footer>
+  © 2026 DailyPositive · Amirlan Timuruly · All rights reserved
+</footer>
+
+</body>
+</html>
